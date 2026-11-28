@@ -6,15 +6,13 @@ a release is its entry here.
 The entries ending in `-db9` are the releases of this repository (the MiSTer-DB9 version); the
 others are the releases of [FrontierMr](https://github.com/ElFDA/FrontierMr), where they were made.
 
-## v2026.10.30-db9
-* Has everything of FrontierMr `v2026.10.30` (the entry below), on top of MiSTer-DB9/Main_MiSTer `b811caa`.
-* **No more unstable cores from update_all**: the filter written by `frontier_install` replaced the default filter
-  of the MiSTer-DB9 database (`!unstable !jtbeta !dualsdram`), so update_all started downloading the
-  `_Unstable` cores. Frontier now writes `filter = [MiSTer] !unstable !jtbeta !dualsdram !misterfirmware` and
-  fixes the older line by itself at the next start; the next update_all removes the unstable cores it had
-  added. Thanks to HerrBerzerk for the report.
+## v2026.11.28-db9
+* Has everything of FrontierMr `v2026.11.28` (the entry below), on top of MiSTer-DB9/Main_MiSTer `b811caa`.
 
-## Unreleased
+## v2026.11.28
+* **"Core" in the OSD of a game goes back to Frontier**, on the last screen, as it used to. For a while it opened the
+  list of the cores of the original MiSTer; that list is now the "MiSTer" entry of the first screen. Alt+F12 and the
+  L+R+Select+Start combo are unchanged.
 * **Neo Geo: romsets in folders**: a folder named like a set of `romsets.xml` (`games/NEOGEO/aof2/`, the files unzipped
   inside) is a game, as the zip of the set already was. Before, such a library showed an almost empty Neo Geo list
   (only the `.neo` files) while the core's browser and "Folders" listed them. The folder can be in any subfolder of
@@ -31,6 +29,14 @@ others are the releases of [FrontierMr](https://github.com/ElFDA/FrontierMr), wh
   were missing on macOS; they are now in the system menu bar, with the Cmd shortcuts (on Windows and Linux
   they are buttons with a menu in the top bar).
   The guides explain how to open the unsigned app on a recent macOS (Privacy & Security → Open Anyway).
+
+## v2026.10.30-db9
+* Has everything of FrontierMr `v2026.10.30` (the entry below), on top of MiSTer-DB9/Main_MiSTer `b811caa`.
+* **No more unstable cores from update_all**: the filter written by `frontier_install` replaced the default filter
+  of the MiSTer-DB9 database (`!unstable !jtbeta !dualsdram`), so update_all started downloading the
+  `_Unstable` cores. Frontier now writes `filter = [MiSTer] !unstable !jtbeta !dualsdram !misterfirmware` and
+  fixes the older line by itself at the next start; the next update_all removes the unstable cores it had
+  added. Thanks to HerrBerzerk for the report.
 
 ## v2026.10.30
 * **The theme editor as a program for Windows, macOS and Linux**: Frontier MRTE (`tools/fe/theme_editor.py`)

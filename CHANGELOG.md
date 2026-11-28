@@ -6,10 +6,16 @@ a release is its entry here.
 The entries ending in `-db9` are the releases of this repository (the MiSTer-DB9 version); the
 others are the releases of [FrontierMr](https://github.com/ElFDA/FrontierMr), where they were made.
 
-## v2026.11.28-db9
-* Has everything of FrontierMr `v2026.11.28` (the entry below), on top of MiSTer-DB9/Main_MiSTer `b811caa`.
+## v2026.11.28b-db9
+* Has everything of FrontierMr `v2026.11.28b` (the entry below), on top of MiSTer-DB9/Main_MiSTer `b811caa`.
 
-## v2026.11.28
+## v2026.11.28b
+* **All the cores of the MiSTer distribution are systems**: 41 more (Atari ST, Acorn Archimedes, Sharp MZ, X1 and
+  MZ-2500, NEC PC-6001 and PC-8001, Macintosh IIci, IIcx and SE/30, NeXT, Sun-2, Sun-3 and SPARCstation 20, AT&T 3B1,
+  Hitachi Basic Master, Game & Watch, NGPC...: Computer, Console, Handheld and Other). Those whose core takes
+  files from an MGL start their games as the others (disks, tapes, cartridges); those which don't (Atari ST,
+  Archimedes, Sharp MZ) or have nothing to load (VT52, Chess, Donut...) show as one entry, the system itself, which
+  starts the core as it is. A system of the second kind is there as soon as its core is installed, with no games folder.
 * **"Core" in the OSD of a game goes back to Frontier**, on the last screen, as it used to. For a while it opened the
   list of the cores of the original MiSTer; that list is now the "MiSTer" entry of the first screen. Alt+F12 and the
   L+R+Select+Start combo are unchanged.
